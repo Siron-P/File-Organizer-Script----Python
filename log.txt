@@ -1,0 +1,17 @@
+INFO:root:Started to organize the files : C:\Users\AcerV15\OneDrive\Documents
+INFO:root:Folder Created: Documents
+INFO:root:File Moved!
+INFO:root:Folder Created: Video
+INFO:root:File Moved!
+INFO:root:Folder Created: Others
+INFO:root:File Moved!
+INFO:root:File Moved!
+INFO:root:File Moved!
+INFO:root:Folder Created: Images
+INFO:root:File Moved!
+INFO:root:File Moved!
+INFO:root:File Moved!
+INFO:root:File Moved!
+INFO:root:File Moved!
+INFO:root:File Moved!
+INFO:root:moved : 11 files and skipped : 0 files
